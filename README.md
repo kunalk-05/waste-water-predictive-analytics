@@ -1,14 +1,9 @@
-# Welcome to SAS® Viya® Workbench
+Wastewater Predictive Analytics
 
-## Looking for examples to get you started?
+This project uses machine learning to predict pump failures in wastewater treatment systems. The goal is to enable proactive maintenance and reduce operational downtime by forecasting failures before they occur.
 
-SAS and Python code examples for use with SAS® Viya® Workbench are available on
-GitHub. After starting SAS® Viya® Workbench, open a terminal* and run the
-following command to clone the examples repository into the root of your
-workspace:
+The repository contains code for data preprocessing, feature engineering, model training, and making predictions. Three large CSV files (pump_failure_dataset.csv, pump_failure_dataset_with_features.csv, and pump_predictions_full.csv) are not included due to GitHub's 100MB file size limit and are listed in the gitignore file.
 
-    git -C $WORKSPACE clone https://github.com/sassoftware/sas-viya-workbench-examples.git
+The project uses Python with libraries including Pandas, NumPy, Scikit-learn, XGBoost, and Matplotlib for data analysis and machine learning. To use this project, clone the repository and install the required dependencies listed in requirements.txt.
 
-\* To open a terminal, you can use the key combination `Control` + `` ` `` or
-enter the menu at the top left and navigate to `Terminal` followed by
-`New Terminal`.
+Created by Kunal K.
